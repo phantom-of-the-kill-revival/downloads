@@ -2,7 +2,7 @@
 
 
 Every download shared in the revival's Discord server, preserved in one place.
-Scanned 2026-11-21: 868 messages across all text channels, 757 files and links catalogued.
+Scanned 2026-11-21, updated 2026-12-05: 2020 messages across all text channels, 1007 files and links catalogued.
 
 
 ## What's in this repo
@@ -10,19 +10,20 @@ Scanned 2026-11-21: 868 messages across all text channels, 757 files and links c
 
 | File | What it is | Size |
 | --- | --- | --- |
-| [`jp.co.gu3.phantom-of-the-kill-jp-12-7-0.ipa`](https://github.com/phantom-of-the-kill-revival/downloads/releases/tag/v1.0) | Phantom of the Kill v12.7.0 IPA — Japanese game, iOS | 3 GB |
-| [`libil2cpp.so`](https://github.com/phantom-of-the-kill-revival/downloads/releases/tag/v1.0) | Unity game binary (ARM64) | 34 MB |
+| [`jp.co.gu3.phantom-of-the-kill-jp-12-7-0.ipa`](https://github.com/phantom-of-the-kill-revival/downloads/releases/tag/v1.0) | Phantom of the Kill v12.7.0 IPA — Japanese game, iOS | 69 MB |
+| [`libil2cpp.so`](https://github.com/phantom-of-the-kill-revival/downloads/releases/tag/v1.0) | Unity game binary (ARM64) | 70 MB |
 | `global-metadata.dat` | IL2CPP metadata (server URLs live in here) | 21 MB |
 | `server.zip` | Early private-server work from 14flash | 4 MB |
 | `PotK_quest_exp.xlsx` | Quest EXP table (chapters 1–2 original, rest custom) by hirotokagami | 82 KB |
 | `PotK-Tier-List-Tyrfing.xlsx` | Tyrfing's General PotK Tier List — snapshot of the live Google Sheet (shared by dedicatus in #general, 2026-11-27) | 232 KB |
 | [`potk-translation-kit.zip`](https://github.com/phantom-of-the-kill-revival/downloads/releases/tag/v1.0) | Translation kit by hirotokagami | 24 MB |
+| `title-screen.zip` | Title screens extracted from old APKs by dedicatus | 14 MB |
 | `TRANSLATION_GUIDE.md` | How to use the translation kit | 16 KB |
 | `downloads-catalog.md` / `downloads-catalog.json` | Full catalog of everything found in Discord | — |
 
-The three files over 25 MB live in the [v1.0 release](https://github.com/phantom-of-the-kill-revival/downloads/releases/tag/v1.0), not in the repo itself.
+Files over 25 MB live in the [v1.0 release](https://github.com/phantom-of-the-kill-revival/downloads/releases/tag/v1.0), not in the repo itself — including the episode videos and gameplay clips added 2026-12-05.
 
-The current test build lives in the [beta-2026-11-23 release](https://github.com/phantom-of-the-kill-revival/downloads/releases/tag/beta-2026-11-23): patched potk-patched.apk (82.5 MB) and potk-patched.ipa (68.7 MB). Install guide in #apk-versions on Discord.
+The current test build lives in the [beta-2026-11-23 release](https://github.com/phantom-of-the-kill-revival/downloads/releases/tag/beta-2026-11-23): patched potk-patched.apk (82.5 MB) and potk-patched.ipa (68.7 MB), plus potk-patched-arm64.apk (85.9 MB, Nov 27) for 64-bit Android / BlueStacks. The PC client (hiroto, Nov 24, 13 GB PoK.rar) is linked from the beta release — Google Drive only, too large for GitHub. Install guide in #apk-versions on Discord.
 
 
 ## Downloads that live elsewhere
@@ -40,7 +41,7 @@ These are linked, not stored here:
 ## What's not in here (yet)
 
 
-The full scan found 1.7 GB: 605 artwork images (642 MB), the ten released anime episodes, and 51 BGM tracks (130 MB). That's too large for a normal git repo, so they stay in Discord for now. One file, `Tyrfing.mp4` (108 MB), is over GitHub's 100 MB per-file limit and would need Git LFS.
+The full scan found 1.7 GB: 605 artwork images (642 MB), the seventeen released anime episodes, and 51 BGM tracks (130 MB). That's too large for a normal git repo, so they stay in Discord for now. Six files are over GitHub's 100 MB per-file limit and live in the v1.0 release instead: `Tyrfing.mp4` (108 MB), `freikugel-ep7-v4.mp4` (104 MB), `freikugel-ep13-v6.mp4` (101 MB), `freikugel-ep17-v2.mp4` (100 MB), `aster_gameplay.mp4` (179 MB), and `2026-08-24_15-52-03.mp4` (310 MB).
 
 
 See [`downloads-catalog.md`](downloads-catalog.md) for the complete list — every file, who posted it, and when.

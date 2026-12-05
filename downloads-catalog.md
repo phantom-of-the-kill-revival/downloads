@@ -1,21 +1,21 @@
 # Phantom of the Kill Revival — Discord Downloads Catalog
 
-Generated 2026-11-21T07:58:07.384051+00:00 (UTC). Guild 1518486443151065148.
-Messages scanned: 868 across 24 text channels.
+Generated 2026-12-05T09:39:08.021287+00:00 (UTC). Guild 1518486443151065148.
+Messages scanned: 2020 across 25 text channels (868 on 2026-11-21, 1152 new on 2026-12-05).
 
 ## Summary
 
-- Total entries: **757** (742 attachments, 15 external links)
-- Attachments downloaded OK: 715
-- Total downloaded (unique files): **1.6 GB**
-- Over GitHub's 100 MB per-file limit: **1**
-- Failed downloads: 0; skipped (>500 MB): 0; size mismatches: 27
+- Total entries: **1007** (930 attachments, 77 external links)
+- Attachments downloaded OK: 930
+- Total downloaded (unique files): **3.7 GB**
+- Over GitHub's 100 MB per-file limit: **6**
+- Failed downloads: 0; skipped (>500 MB): 0; size mismatches: 42
 
 ## #📝welcome-and-rules (1 files/links, 2.0 MB downloaded)
 
 - **IMG_2046.png** (2.0 MB, attachment) — royalchristfer, 2026-06-22, msg 1518499778709684245 — local: `downloads-scan/welcome-and-rules/IMG_2046.png`
 
-## #📢announcements (7 files/links, 9.6 MB downloaded)
+## #📢announcements (9 files/links, 25.1 MB downloaded)
 
 - **IMG_2061.png** (1.8 MB, attachment) — royalchristfer, 2026-06-22, msg 1518537503055937656 — local: `downloads-scan/announcements/IMG_2061.png`
 - **IMG_1868.png** (55.0 KB, attachment) — royalchristfer, 2026-06-23, msg 1518869565449179166 — local: `downloads-scan/announcements/IMG_1868.png` — SIZE MISMATCH: expected 56318, got 215082
@@ -24,8 +24,10 @@ Messages scanned: 868 across 24 text channels.
 - **gemini_generated_video_9F660F4B.mov** (2.4 MB, attachment) — royalchristfer, 2026-07-27, msg 1531153738994290828 — local: `downloads-scan/announcements/gemini_generated_video_9F660F4B.mov`
 - **IMG_2791.png** (2.0 MB, attachment) — royalchristfer, 2026-07-27, msg 1531154503406190734 — local: `downloads-scan/announcements/IMG_2791.png`
 - **IMG_3026.png** (1.1 MB, attachment) — royalchristfer, 2026-07-30, msg 1532281549725368381 — local: `downloads-scan/announcements/IMG_3026.png`
+- **revival-banner.gif** (13.4 MB, attachment) — Meta, 2026-11-22, msg 1574023568134512742 — local: `downloads-scan/announcements/revival-banner.gif`
+- **potk-invite-tyrfing-join-us-v3.png** (2.0 MB, attachment) — Meta, 2026-11-22, msg 1574034418434056193 — local: `downloads-scan/announcements/potk-invite-tyrfing-join-us-v3.png`
 
-## #🗣️general (19 files/links, 2.9 MB downloaded)
+## #🗣️general (111 files/links, 193.5 MB downloaded)
 
 - **eefa806e041daedb0d2925ad835c96fb-2721743562.webp** (19.5 KB, attachment) — _.freebie._5225, 2026-06-23, msg 1518781533274509443 — local: `downloads-scan/general/eefa806e041daedb0d2925ad835c96fb-2721743562.webp`
 - **Screenshot_20240403_170723.jpg** (149.2 KB, attachment) — wolfmannsw, 2026-06-23, msg 1518793137072377986 — local: `downloads-scan/general/Screenshot_20240403_170723.jpg`
@@ -46,20 +48,122 @@ Messages scanned: 868 across 24 text channels.
 - **IMG_5191.jpg** (324.7 KB, attachment) — royalchristfer, 2026-11-17, msg 1572152732935135293 — local: `downloads-scan/general/IMG_5191.jpg` — SIZE MISMATCH: expected 332496, got 1892363
 - **image.png** (14.3 KB, attachment) — plain_ass_nobody, 2026-11-18, msg 1572526673348264048 — local: `downloads-scan/general/image.png` — SIZE MISMATCH: expected 14596, got 15779
 - **togif.gif** (size unknown, external_link) — l_orge, 2026-11-18, msg 1572531377478307871 — url: https://cdn.discordapp.com/attachments/1532503525769347152/1566256920438771712/togif.gif — external host — file lives off Discord, not downloaded
+- **image0.gif** (4.4 MB, attachment) — royalchristfer, 2026-11-23, msg 1574411682904805427 — local: `downloads-scan/general/image0.gif`
+- **IMG_1196.png** (596.8 KB, attachment) — dedicatus., 2026-11-23, msg 1574462787751649350 — local: `downloads-scan/general/IMG_1196.png`
+- **image.png** (1.2 MB, attachment) — hirotokagami, 2026-11-23, msg 1574463591791202434 — local: `downloads-scan/general/1574463591791202434_image.png`
+- **image.png** (839.3 KB, attachment) — hirotokagami, 2026-11-23, msg 1574463591791202434 — local: `downloads-scan/general/1574463591791202434_image.png`
+- **exvius-offline** (size unknown, external_link) — hirotokagami, 2026-11-23, msg 1574465149346259136 — url: https://github.com/Elvlin/exvius-offline — external host — file lives off Discord, not downloaded
+- **image0.jpg** (248.8 KB, attachment) — luismans3981, 2026-11-23, msg 1574571091320373258 — local: `downloads-scan/general/image0.jpg`
+- **Screenshot_2026-11-24-02-30-44-028_jp.co.gu3.punk.jpg** (260.1 KB, attachment) — pandora_pereiira, 2026-11-24, msg 1574658853595906060 — local: `downloads-scan/general/Screenshot_2026-11-24-02-30-44-028_jp.co.gu3.punk.jpg`
+- **link** (size unknown, external_link) — don_is_plain, 2026-11-24, msg 1574811857267462365 — url: https://potk-fan-database.neocities.org/ — external host — file lives off Discord, not downloaded
+- **image.png** (79.2 KB, attachment) — hirotokagami, 2026-11-24, msg 1574813657647292649 — local: `downloads-scan/general/1574813657647292649_image.png` — SIZE MISMATCH: expected 81136, got 122489
+- **Screenshot_2026-11-25_at_09.34.25.png** (1.6 MB, attachment) — dedicatus., 2026-11-25, msg 1575038485272727674 — local: `downloads-scan/general/Screenshot_2026-11-25_at_09.34.25.png`
+- **image.png** (3.3 MB, attachment) — moruma., 2026-11-25, msg 1575039717639192617 — local: `downloads-scan/general/1575039717639192617_image.png`
+- **id1629557558** (size unknown, external_link) — moruma., 2026-11-25, msg 1575040176315695236 — url: https://decrypt.day/app/id1629557558 — external host — file lives off Discord, not downloaded
+- **IMG_1216.png** (2.0 MB, attachment) — dedicatus., 2026-11-25, msg 1575041612466098248 — local: `downloads-scan/general/IMG_1216.png`
+- **IMG_1215.png** (2.1 MB, attachment) — dedicatus., 2026-11-25, msg 1575041612466098248 — local: `downloads-scan/general/IMG_1215.png`
+- **IMG_1211.png** (1.9 MB, attachment) — dedicatus., 2026-11-25, msg 1575041612466098248 — local: `downloads-scan/general/IMG_1211.png`
+- **IMG_1212.png** (2.0 MB, attachment) — dedicatus., 2026-11-25, msg 1575041612466098248 — local: `downloads-scan/general/IMG_1212.png`
+- **link** (size unknown, external_link) — Meta, 2026-11-25, msg 1575043580718751764 — url: https://{0}.gu3.jp/ — external host — file lives off Discord, not downloaded
+- **link** (size unknown, external_link) — Meta, 2026-11-25, msg 1575043580718751764 — url: https://{0}.gu3.jp/dlc/production{1}/{2}/ — external host — file lives off Discord, not downloaded
+- **beta-2026-11-23** (size unknown, external_link) — Meta, 2026-11-25, msg 1575043885766549616 — url: https://github.com/phantom-of-the-kill-revival/downloads/releases/tag/beta-2026-11-23 — external host — file lives off Discord, not downloaded
+- **Screenshot_2026-11-25_at_10.08.47.png** (2.5 MB, attachment) — dedicatus., 2026-11-25, msg 1575046752560615439 — local: `downloads-scan/general/Screenshot_2026-11-25_at_10.08.47.png`
+- **Screenshot_2026-11-25_at_10.09.01.png** (2.6 MB, attachment) — dedicatus., 2026-11-25, msg 1575046752560615439 — local: `downloads-scan/general/Screenshot_2026-11-25_at_10.09.01.png`
+- **Screenshot_2026-11-23_at_16.28.34.png** (653.8 KB, attachment) — dedicatus., 2026-11-25, msg 1575046752560615439 — local: `downloads-scan/general/Screenshot_2026-11-23_at_16.28.34.png`
+- **watch** (size unknown, external_link) — dedicatus., 2026-11-25, msg 1575046752560615439 — url: https://www.youtube.com/watch?v=iIe6HXOifGk — external host — file lives off Discord, not downloaded
+- **rn_image_picker_lib_temp_90c7d3e6-9bd1-40aa-a789-7e796c38e994.jpg** (3.8 MB, attachment) — l_orge, 2026-11-25, msg 1575047312148004959 — local: `downloads-scan/general/rn_image_picker_lib_temp_90c7d3e6-9bd1-40aa-a789-7e796c38e994.jpg` — SIZE MISMATCH: expected 3988569, got 4095828
+- **glorp.gif** (size unknown, external_link) — l_orge, 2026-11-25, msg 1575047323610779709 — url: https://cdn.discordapp.com/attachments/234713291593613332/1501598958139609098/glorp.gif — external host — file lives off Discord, not downloaded
+- **togif.gif** (size unknown, external_link) — l_orge, 2026-11-25, msg 1575047579098423377 — url: https://cdn.discordapp.com/attachments/1532503525769347152/1566256920438771712/togif.gif — external host — file lives off Discord, not downloaded
+- **IMG_1114.jpg** (57.5 KB, attachment) — dedicatus., 2026-11-25, msg 1575048117294997505 — local: `downloads-scan/general/IMG_1114.jpg`
+- **glorp.gif** (size unknown, external_link) — l_orge, 2026-11-25, msg 1575048183657136158 — url: https://cdn.discordapp.com/attachments/234713291593613332/1501598958139609098/glorp.gif — external host — file lives off Discord, not downloaded
+- **20261125-1823-59.6970998.mp4** (7.9 MB, attachment) — hirotokagami, 2026-11-25, msg 1575215715861135524 — local: `downloads-scan/general/20261125-1823-59.6970998.mp4`
+- **image.png** (74.9 KB, attachment) — hirotokagami, 2026-11-25, msg 1575217241216127197 — local: `downloads-scan/general/1575217241216127197_image.png` — SIZE MISMATCH: expected 76686, got 91506
+- **image.png** (1.6 MB, attachment) — moruma., 2026-11-25, msg 1575217349576097892 — local: `downloads-scan/general/1575217349576097892_image.png`
+- **image.png** (1.8 MB, attachment) — hirotokagami, 2026-11-25, msg 1575219831983312918 — local: `downloads-scan/general/1575219831983312918_image.png`
+- **link** (size unknown, external_link) — don_is_plain, 2026-11-26, msg 1575532586996998255 — url: https://potk-fan-database.neocities.org/ — external host — file lives off Discord, not downloaded
+- **1e_kxDBJNOCbfUs1zqANCr3CLkeFsQoVaEDg1BC1W7gY** (size unknown, external_link) — don_is_plain, 2026-11-26, msg 1575532586996998255 — url: https://docs.google.com/spreadsheets/d/1e_kxDBJNOCbfUs1zqANCr3CLkeFsQoVaEDg1BC1W7gY — external host — file lives off Discord, not downloaded
+- **1NT34XKrno9FHU3ucsLOINKNkct2jOGYauTvCal2TrZM** (size unknown, external_link) — don_is_plain, 2026-11-26, msg 1575532586996998255 — url: https://docs.google.com/spreadsheets/d/1NT34XKrno9FHU3ucsLOINKNkct2jOGYauTvCal2TrZM — external host — file lives off Discord, not downloaded
+- **1ENihJoemensM348Cli_kxrc3CIAZl3m3vWuMoi6dVI8** (size unknown, external_link) — don_is_plain, 2026-11-26, msg 1575532586996998255 — url: https://docs.google.com/spreadsheets/d/1ENihJoemensM348Cli_kxrc3CIAZl3m3vWuMoi6dVI8 — external host — file lives off Discord, not downloaded
+- **Screenshot_2026-11-27-15-06-27-756_jp.co.gu3.punk.jpg** (95.8 KB, attachment) — narina2883, 2026-11-27, msg 1575786500421849170 — local: `downloads-scan/general/Screenshot_2026-11-27-15-06-27-756_jp.co.gu3.punk.jpg`
+- **beta-2026-11-23** (size unknown, external_link) — Meta, 2026-11-27, msg 1575805231504302141 — url: https://github.com/phantom-of-the-kill-revival/downloads/releases/tag/beta-2026-11-23 — external host — file lives off Discord, not downloaded
+- **%E3%82%AA%E3%82%B9%E3%82%B9%E3%83%A1%E3%82%AD%E3%83%A3%E3%83%A9** (size unknown, external_link) — Meta, 2026-11-27, msg 1575805605367648319 — url: https://pok.gamerch.com/%E3%82%AA%E3%82%B9%E3%82%B9%E3%83%A1%E3%82%AD%E3%83%A3%E3%83%A9 — external host — file lives off Discord, not downloaded
+- **htmlview#gid=35134077** (size unknown, external_link) — dedicatus., 2026-11-27, msg 1575808382911258624 — url: https://docs.google.com/spreadsheets/u/0/d/1ta3QnA4tG-nRg1N065jqtHPO30uBV79oCDHxeVNAr9A/htmlview#gid=35134077 — external host — file lives off Discord, not downloaded
+- **20261124-1750-09.0371080.mp4** (3.3 MB, attachment) — hirotokagami, 2026-11-27, msg 1575882499538817094 — local: `downloads-scan/general/20261124-1750-09.0371080.mp4`
+- **IMG_0398.png** (2.9 MB, attachment) — hirotokagami, 2026-11-27, msg 1575885192407818282 — local: `downloads-scan/general/IMG_0398.png`
+- **ScreenRecording_11-27-2026_7-01-38_pm_1.mov** (6.8 MB, attachment) — dedicatus., 2026-11-27, msg 1575904824719970354 — local: `downloads-scan/general/ScreenRecording_11-27-2026_7-01-38_pm_1.mov`
+- **IMG_1290.jpg** (47.2 KB, attachment) — dedicatus., 2026-11-27, msg 1575905651899498609 — local: `downloads-scan/general/IMG_1290.jpg`
+- **IMG_1295.png** (1.6 MB, attachment) — dedicatus., 2026-11-27, msg 1575947374113595422 — local: `downloads-scan/general/IMG_1295.png`
+- **IMG_1294.png** (1.6 MB, attachment) — dedicatus., 2026-11-27, msg 1575947374113595422 — local: `downloads-scan/general/IMG_1294.png`
+- **link** (size unknown, external_link) — moruma., 2026-11-28, msg 1576101178931028209 — url: https://phankill.tumblr.com/ — external host — file lives off Discord, not downloaded
+- **20261128-0511-15.4266299.mp4** (26.0 MB, attachment) — hirotokagami, 2026-11-28, msg 1576103460284137482 — local: `downloads-scan/general/20261128-0511-15.4266299.mp4`
+- **beta-2026-11-23** (size unknown, external_link) — Meta, 2026-11-28, msg 1576104939783065744 — url: https://github.com/phantom-of-the-kill-revival/downloads/releases/tag/beta-2026-11-23 — external host — file lives off Discord, not downloaded
+- **Screenshot_2026-11-28-12-38-48-991_jp.co.gu3.punk.jpg** (183.4 KB, attachment) — narina2883, 2026-11-28, msg 1576112595016884346 — local: `downloads-scan/general/Screenshot_2026-11-28-12-38-48-991_jp.co.gu3.punk.jpg`
+- **Screenshot_2026-11-28-12-33-57-140_jp.co.gu3.punk.jpg** (111.0 KB, attachment) — narina2883, 2026-11-28, msg 1576112897979973744 — local: `downloads-scan/general/Screenshot_2026-11-28-12-33-57-140_jp.co.gu3.punk.jpg`
+- **anime-chibi-anime** (size unknown, external_link) — l_orge, 2026-11-28, msg 1576123846652854424 — url: https://klipy.com/gifs/anime-chibi-anime — external host — file lives off Discord, not downloaded
+- **Screenshot_20261128_151331.jpg** (226.1 KB, attachment) — starsparxlingxozmoz, 2026-11-28, msg 1576154261631537285 — local: `downloads-scan/general/Screenshot_20261128_151331.jpg`
+- **beta-2026-11-23** (size unknown, external_link) — Meta, 2026-11-28, msg 1576154828047130746 — url: https://github.com/phantom-of-the-kill-revival/downloads/releases/tag/beta-2026-11-23 — external host — file lives off Discord, not downloaded
+- **20261128-0838-20.3336267.mp4** (40.5 MB, attachment) — hirotokagami, 2026-11-28, msg 1576155815813840916 — local: `downloads-scan/general/20261128-0838-20.3336267.mp4`
+- **beta-2026-11-23** (size unknown, external_link) — Meta, 2026-11-28, msg 1576158787025248297 — url: https://github.com/phantom-of-the-kill-revival/downloads/releases/tag/beta-2026-11-23 — external host — file lives off Discord, not downloaded
+- **image.png** (1.2 MB, attachment) — antimony666, 2026-11-28, msg 1576358842994794658 — local: `downloads-scan/general/1576358842994794658_image.png`
+- **IMG_5414.png** (3.3 MB, attachment) — royalchristfer, 2026-11-28, msg 1576362250174865459 — local: `downloads-scan/general/IMG_5414.png`
+- **IMG_5415.png** (3.6 MB, attachment) — royalchristfer, 2026-11-28, msg 1576362744553279600 — local: `downloads-scan/general/IMG_5415.png`
+- **Phantom_of_the_Kill_x_Madoka_Magica_Collab_Ultimate_Madoka_Final_Skill.mov** (4.4 MB, attachment) — paradox8156, 2026-11-28, msg 1576376752098246757 — local: `downloads-scan/general/Phantom_of_the_Kill_x_Madoka_Magica_Collab_Ultimate_Madoka_Final_Skill.mov`
+- **IMG_1350.png** (1.5 MB, attachment) — dedicatus., 2026-11-29, msg 1576568321812340856 — local: `downloads-scan/general/IMG_1350.png`
+- **IMG_1351.png** (1.6 MB, attachment) — dedicatus., 2026-11-29, msg 1576568321812340856 — local: `downloads-scan/general/IMG_1351.png`
+- **IMG_2933.png** (371.8 KB, attachment) — royalchristfer, 2026-11-29, msg 1576681452064477465 — local: `downloads-scan/general/IMG_2933.png` — SIZE MISMATCH: expected 380722, got 2114039
+- **beta-2026-11-23** (size unknown, external_link) — Meta, 2026-11-29, msg 1576740609278873681 — url: https://github.com/phantom-of-the-kill-revival/downloads/releases/tag/beta-2026-11-23 — external host — file lives off Discord, not downloaded
+- **IMG_1359.png** (1.5 MB, attachment) — dedicatus., 2026-11-30, msg 1577018262560968905 — local: `downloads-scan/general/IMG_1359.png`
+- **ScreenRecording_12-01-2026_9-46-01_am_1.mov** (5.1 MB, attachment) — dedicatus., 2026-12-01, msg 1577214610053005312 — local: `downloads-scan/general/ScreenRecording_12-01-2026_9-46-01_am_1.mov`
+- **IMG_2669.jpg** (212.6 KB, attachment) — paradox8156, 2026-12-01, msg 1577334431809806396 — local: `downloads-scan/general/IMG_2669.jpg`
+- **IMG_1380.png** (2.4 MB, attachment) — dedicatus., 2026-12-01, msg 1577358636865294386 — local: `downloads-scan/general/IMG_1380.png`
+- **IMG_1383.png** (2.0 MB, attachment) — dedicatus., 2026-12-01, msg 1577366569602781194 — local: `downloads-scan/general/IMG_1383.png`
+- **rn_image_picker_lib_temp_3c382e66-f91f-430d-83ea-6067fc9ad875.gif** (size unknown, external_link) — l_orge, 2026-12-01, msg 1577369757819215952 — url: https://cdn.discordapp.com/attachments/1532503525769347152/1576653022434697246/rn_image_picker_lib_temp_3c382e66-f91f-430d-83ea-6067fc9ad875.gif — external host — file lives off Discord, not downloaded
+- **togif.gif** (size unknown, external_link) — l_orge, 2026-12-01, msg 1577369834633830460 — url: https://cdn.discordapp.com/attachments/1532503525769347152/1559357991730552873/togif.gif — external host — file lives off Discord, not downloaded
+- **IMG_20261202_010412.jpg** (1.0 MB, attachment) — lunar0596, 2026-12-01, msg 1577407686050578445 — local: `downloads-scan/general/IMG_20261202_010412.jpg`
+- **playlist** (size unknown, external_link) — cilantro07, 2026-12-02, msg 1577512703403098204 — url: https://youtube.com/playlist?list=PL1IxTFgYJMeBmzGY2axtGmbXJQWt-xcIE&si=8QVKbF8qTkrXrDRW — external host — file lives off Discord, not downloaded
+- **ScreenRecording_12-02-2026_0-23-59_pm_1.mov** (9.0 MB, attachment) — dedicatus., 2026-12-02, msg 1577617077714428094 — local: `downloads-scan/general/ScreenRecording_12-02-2026_0-23-59_pm_1.mov`
+- **IMG_1369.png** (1.2 MB, attachment) — dedicatus., 2026-12-02, msg 1577675932834078735 — local: `downloads-scan/general/IMG_1369.png`
+- **IMG_1390.png** (1.7 MB, attachment) — dedicatus., 2026-12-02, msg 1577675963179868272 — local: `downloads-scan/general/IMG_1390.png`
+- **IMG_1391.png** (752.1 KB, attachment) — dedicatus., 2026-12-02, msg 1577675963179868272 — local: `downloads-scan/general/IMG_1391.png`
+- **ScreenRecording_12-02-2026_4-19-51_pm_1.mov** (6.9 MB, attachment) — dedicatus., 2026-12-02, msg 1577676076975657020 — local: `downloads-scan/general/ScreenRecording_12-02-2026_4-19-51_pm_1.mov`
+- **IMG_1393.png** (2.0 MB, attachment) — dedicatus., 2026-12-02, msg 1577723894843052203 — local: `downloads-scan/general/IMG_1393.png`
+- **IMG_1394.png** (1.0 MB, attachment) — dedicatus., 2026-12-02, msg 1577723894843052203 — local: `downloads-scan/general/IMG_1394.png`
+- **IMG_1395.png** (1.0 MB, attachment) — dedicatus., 2026-12-02, msg 1577723894843052203 — local: `downloads-scan/general/IMG_1395.png`
+- **IMG_1399.png** (2.2 MB, attachment) — dedicatus., 2026-12-02, msg 1577785238950641804 — local: `downloads-scan/general/IMG_1399.png`
+- **IMG_1401.png** (2.2 MB, attachment) — dedicatus., 2026-12-02, msg 1577785238950641804 — local: `downloads-scan/general/IMG_1401.png`
+- **Screenshot_2024-05-27-12-04-24-425_jp.co.gu3.punk_033659.jpg** (118.2 KB, attachment) — lunar0596, 2026-12-03, msg 1577989810847617024 — local: `downloads-scan/general/Screenshot_2024-05-27-12-04-24-425_jp.co.gu3.punk_033659.jpg`
+- **Screenshot_20261203_173202.jpg** (200.5 KB, attachment) — zhendra4361, 2026-12-03, msg 1577996035991539722 — local: `downloads-scan/general/Screenshot_20261203_173202.jpg`
+- **watch** (size unknown, external_link) — dedicatus., 2026-12-03, msg 1578029471238324316 — url: https://www.youtube.com/watch?v=9Yho-eu8ft0 — external host — file lives off Discord, not downloaded
+- **watch** (size unknown, external_link) — dedicatus., 2026-12-03, msg 1578031940479750165 — url: https://www.youtube.com/watch?v=VblLBdSxpG0 — external host — file lives off Discord, not downloaded
+- **image.png** (52.0 KB, attachment) — don_is_plain, 2026-12-03, msg 1578094271557275852 — local: `downloads-scan/general/1578094271557275852_image.png` — SIZE MISMATCH: expected 53266, got 65252
+- **image.png** (68.1 KB, attachment) — don_is_plain, 2026-12-03, msg 1578097426311684217 — local: `downloads-scan/general/1578097426311684217_image.png` — SIZE MISMATCH: expected 69734, got 76323
+- **image.png** (20.2 KB, attachment) — don_is_plain, 2026-12-03, msg 1578097618397962323 — local: `downloads-scan/general/1578097618397962323_image.png`
+- **image.png** (67.1 KB, attachment) — don_is_plain, 2026-12-03, msg 1578099410544369744 — local: `downloads-scan/general/1578099410544369744_image.png` — SIZE MISMATCH: expected 68714, got 91478
+- **image.png** (68.8 KB, attachment) — don_is_plain, 2026-12-03, msg 1578099830071361638 — local: `downloads-scan/general/1578099830071361638_image.png` — SIZE MISMATCH: expected 70442, got 99725
 
-## #🎤off-topic (1 files/links, 114.0 KB downloaded)
+## #🎤off-topic (9 files/links, 470.8 MB downloaded)
 
 - **image-21-1.png** (114.0 KB, attachment) — l_orge, 2026-08-08, msg 1535442252871241889 — local: `downloads-scan/off-topic/image-21-1.png`
+- **image.png** (3.6 MB, attachment) — moruma., 2026-11-25, msg 1575054135013810267 — local: `downloads-scan/off-topic/image.png` — SIZE MISMATCH: expected 3804918, got 4297786
+- **image.png** (4.1 MB, attachment) — moruma., 2026-11-25, msg 1575054943952314398 — local: `downloads-scan/off-topic/image.png`
+- **image.png** (2.0 MB, attachment) — moruma., 2026-11-25, msg 1575054943952314398 — local: `downloads-scan/off-topic/image.png` — SIZE MISMATCH: expected 2122504, got 4294360
+- **image.png** (4.1 MB, attachment) — moruma., 2026-11-25, msg 1575054943952314398 — local: `downloads-scan/off-topic/image.png`
+- **image.png** (1.3 MB, attachment) — moruma., 2026-11-25, msg 1575056373304270953 — local: `downloads-scan/off-topic/image.png`
+- **2026-08-24_15-52-03.mp4** (296.0 MB, attachment) — moruma., 2026-11-25, msg 1575057761329479811 — local: `downloads-scan/off-topic/2026-08-24_15-52-03.mp4`
+- **aster_gameplay.mp4** (170.6 MB, attachment) — moruma., 2026-11-25, msg 1575060260161589299 — local: `downloads-scan/off-topic/aster_gameplay.mp4`
+- **image.png** (38.3 KB, attachment) — moruma., 2026-12-01, msg 1577147943763316786 — local: `downloads-scan/off-topic/image.png` — SIZE MISMATCH: expected 39260, got 57198
 
 ## #start-here (2 files/links, 2.8 MB downloaded)
 
 - **IMG_2046.png** (2.0 MB, attachment) — royalchristfer, 2026-06-22, msg 1518499859878121592 — local: `downloads-scan/start-here/IMG_2046.png`
 - **itranslator-banner.gif** (845.9 KB, attachment) — iTranslator, 2026-06-23, msg 1518873675418308682 — local: `downloads-scan/start-here/itranslator-banner.gif`
 
-## #💻apk-versions (2 files/links, 69.3 MB downloaded)
+## #💻apk-versions (4 files/links, 155.2 MB downloaded)
 
 - **file** (size unknown, external_link) — royalchristfer, 2026-06-29, msg 1521268534586376253 — url: https://www.mediafire.com/file/6dns38nig7ln6go/phantom-of-the-kill-v12.7.0-mod-mundoperfecto.net.apk/file — external host — file lives off Discord, not downloaded
 - **jp.co.gu3.phantom-of-the-kill-jp-12-7-0.ipa** (69.3 MB, attachment) — dedicatus., 2026-11-19, msg 1572858803089571922 — local: `downloads-scan/apk-versions/jp.co.gu3.phantom-of-the-kill-jp-12-7-0.ipa`
+- **potk-patched.apk** (size unknown, external_link) — Meta, 2026-11-23, msg 1574564966751543437 — url: https://cdn.discordapp.com/attachments/1518488644569141389/1574447688462893228/potk-patched.apk?ex=6b05ae2c&is=6b045cac&hm=6581b8d99b8ce25d27c474d30cc4169dbe4b2d321ad98adc549278de8c13729e& — external host — file lives off Discord, not downloaded
+- **potk-patched-arm64.apk** (85.9 MB, attachment) — dedicatus., 2026-11-27, msg 1575887851223257129 — local: `downloads-scan/apk-versions/potk-patched-arm64.apk`
 
 ## #🎥video-library (4 files/links, 132.1 MB downloaded)
 
@@ -68,7 +172,7 @@ Messages scanned: 868 across 24 text channels.
 - **RPReplay_Final1716781217.mov** (11.4 MB, attachment) — paradox8156, 2026-10-30, msg 1565721530472603728 — local: `downloads-scan/video-library/RPReplay_Final1716781217.mov`
 - **Tyrfing.mp4** (107.6 MB, attachment) — paradox8156, 2026-11-02, msg 1566694412891721778 — local: `downloads-scan/video-library/Tyrfing.mp4`
 
-## #🔎research (34 files/links, 154.5 MB downloaded)
+## #🔎research (51 files/links, 192.3 MB downloaded)
 
 - **server.zip** (3.9 MB, attachment) — 14flash, 2026-06-29, msg 1521034148834312383 — local: `downloads-scan/research/server.zip`
 - **download** (size unknown, external_link) — cilantro07, 2026-06-29, msg 1521261632280461544 — url: https://potk.en.uptodown.com/android/download — external host — file lives off Discord, not downloaded
@@ -104,21 +208,79 @@ Messages scanned: 868 across 24 text channels.
 - **PotK_quest_exp.xlsx** (82.1 KB, attachment) — hirotokagami, 2026-11-18, msg 1572641007672238241 — local: `downloads-scan/research/PotK_quest_exp.xlsx`
 - **image.png** (1.5 MB, attachment) — hirotokagami, 2026-11-20, msg 1573482720569327727 — local: `downloads-scan/research/1573482720569327727_image.png`
 - **image.png** (1.4 MB, attachment) — hirotokagami, 2026-11-20, msg 1573487203462684785 — local: `downloads-scan/research/image.png`
+- **IMG_1309.png** (2.1 MB, attachment) — dedicatus., 2026-11-28, msg 1576307713351094373 — local: `downloads-scan/research/IMG_1309.png`
+- **IMG_1310.png** (4.3 MB, attachment) — dedicatus., 2026-11-28, msg 1576307713351094373 — local: `downloads-scan/research/IMG_1310.png`
+- **IMG_1311.png** (2.1 MB, attachment) — dedicatus., 2026-11-28, msg 1576307713351094373 — local: `downloads-scan/research/IMG_1311.png`
+- **Screenshot_2026-11-28_at_21.46.25.png** (2.4 MB, attachment) — dedicatus., 2026-11-28, msg 1576308400986529984 — local: `downloads-scan/research/Screenshot_2026-11-28_at_21.46.25.png`
+- **beta-2026-11-23** (size unknown, external_link) — Meta, 2026-11-30, msg 1576758503912251434 — url: https://github.com/phantom-of-the-kill-revival/downloads/releases/tag/beta-2026-11-23 — external host — file lives off Discord, not downloaded
+- **title-screen.zip** (13.2 MB, attachment) — dedicatus., 2026-11-30, msg 1576916108802265109 — local: `downloads-scan/research/title-screen.zip`
+- **Screenshot_2026-11-30_at_19.08.20.png** (2.3 MB, attachment) — dedicatus., 2026-11-30, msg 1576993683985670144 — local: `downloads-scan/research/Screenshot_2026-11-30_at_19.08.20.png`
+- **Screenshot_2026-11-30_at_19.08.36.png** (1.7 MB, attachment) — dedicatus., 2026-11-30, msg 1576993683985670144 — local: `downloads-scan/research/Screenshot_2026-11-30_at_19.08.36.png`
+- **Screenshot_2026-11-30_at_19.13.10.png** (2.5 MB, attachment) — dedicatus., 2026-11-30, msg 1576994582451986585 — local: `downloads-scan/research/Screenshot_2026-11-30_at_19.13.10.png`
+- **IMG_1366.png** (1.8 MB, attachment) — dedicatus., 2026-11-30, msg 1576995860439634152 — local: `downloads-scan/research/IMG_1366.png`
+- **IMG_1367.png** (1.3 MB, attachment) — dedicatus., 2026-11-30, msg 1576995860439634152 — local: `downloads-scan/research/IMG_1367.png`
+- **IMG_1345.png** (1.6 MB, attachment) — dedicatus., 2026-11-30, msg 1576996190350868543 — local: `downloads-scan/research/IMG_1345.png`
+- **title-ver5.2.0.jpg** (133.7 KB, attachment) — Meta, 2026-11-30, msg 1577003438305447977 — local: `downloads-scan/research/title-ver5.2.0.jpg`
+- **title-press-start-black.png** (189.9 KB, attachment) — Meta, 2026-11-30, msg 1577003438305447977 — local: `downloads-scan/research/title-press-start-black.png`
+- **title-ensemble-cast.jpg** (195.0 KB, attachment) — Meta, 2026-11-30, msg 1577003438305447977 — local: `downloads-scan/research/title-ensemble-cast.jpg`
+- **image.png** (55.6 KB, attachment) — hirotokagami, 2026-11-30, msg 1577054979590455326 — local: `downloads-scan/research/1577054979590455326_image.png` — SIZE MISMATCH: expected 56894, got 100272
+- **rn_image_picker_lib_temp_3c382e66-f91f-430d-83ea-6067fc9ad875.gif** (size unknown, external_link) — l_orge, 2026-12-01, msg 1577251140154818704 — url: https://cdn.discordapp.com/attachments/1532503525769347152/1576653022434697246/rn_image_picker_lib_temp_3c382e66-f91f-430d-83ea-6067fc9ad875.gif — external host — file lives off Discord, not downloaded
 
-## #🈲translation-jp (2 files/links, 24.2 MB downloaded)
+## #🈲translation-jp (21 files/links, 24.2 MB downloaded)
 
 - **potk-translation-kit.zip** (24.2 MB, attachment) — hirotokagami, 2026-11-20, msg 1573446334164242663 — local: `downloads-scan/translation-jp/potk-translation-kit.zip`
 - **TRANSLATION_GUIDE.md** (15.6 KB, attachment) — hirotokagami, 2026-11-20, msg 1573446334164242663 — local: `downloads-scan/translation-jp/TRANSLATION_GUIDE.md`
+- **IMG_1254.png** (size unknown, external_link) — Meta, 2026-11-26, msg 1575587694266818722 — url: https://cdn.discordapp.com/attachments/1518486443968823391/1575551500988715182/IMG_1254.png — external host — file lives off Discord, not downloaded
+- **IMG_1255.png** (size unknown, external_link) — Meta, 2026-11-26, msg 1575587694266818722 — url: https://cdn.discordapp.com/attachments/1518486443968823391/1575551501596754031/IMG_1255.png — external host — file lives off Discord, not downloaded
+- **IMG_1256.png** (size unknown, external_link) — Meta, 2026-11-26, msg 1575587694266818722 — url: https://cdn.discordapp.com/attachments/1518486443968823391/1575551501986828289/IMG_1256.png — external host — file lives off Discord, not downloaded
+- **IMG_1257.png** (size unknown, external_link) — Meta, 2026-11-26, msg 1575587694266818722 — url: https://cdn.discordapp.com/attachments/1518486443968823391/1575551502347665408/IMG_1257.png — external host — file lives off Discord, not downloaded
+- **IMG_1258.png** (size unknown, external_link) — Meta, 2026-11-26, msg 1575587694266818722 — url: https://cdn.discordapp.com/attachments/1518486443968823391/1575551502670495804/IMG_1258.png — external host — file lives off Discord, not downloaded
+- **IMG_1259.png** (size unknown, external_link) — Meta, 2026-11-26, msg 1575587694266818722 — url: https://cdn.discordapp.com/attachments/1518486443968823391/1575551503303712919/IMG_1259.png — external host — file lives off Discord, not downloaded
+- **IMG_1260.png** (size unknown, external_link) — Meta, 2026-11-26, msg 1575587694266818722 — url: https://cdn.discordapp.com/attachments/1518486443968823391/1575551512535367751/IMG_1260.png — external host — file lives off Discord, not downloaded
+- **IMG_1261.png** (size unknown, external_link) — Meta, 2026-11-26, msg 1575587694266818722 — url: https://cdn.discordapp.com/attachments/1518486443968823391/1575551514448240751/IMG_1261.png — external host — file lives off Discord, not downloaded
+- **texture_preview.png** (size unknown, external_link) — Meta, 2026-11-26, msg 1575588722601107636 — url: https://cdn.discordapp.com/attachments/1518486443968823391/1575545817274523678/texture_preview.png — external host — file lives off Discord, not downloaded
+- **IMG_1244.png** (size unknown, external_link) — Meta, 2026-11-26, msg 1575588726904725724 — url: https://cdn.discordapp.com/attachments/1518486443968823391/1575551397984735372/IMG_1244.png — external host — file lives off Discord, not downloaded
+- **IMG_1245.png** (size unknown, external_link) — Meta, 2026-11-26, msg 1575588726904725724 — url: https://cdn.discordapp.com/attachments/1518486443968823391/1575551398496706610/IMG_1245.png — external host — file lives off Discord, not downloaded
+- **IMG_1246.png** (size unknown, external_link) — Meta, 2026-11-26, msg 1575588726904725724 — url: https://cdn.discordapp.com/attachments/1518486443968823391/1575551398924521674/IMG_1246.png — external host — file lives off Discord, not downloaded
+- **IMG_1247.png** (size unknown, external_link) — Meta, 2026-11-26, msg 1575588726904725724 — url: https://cdn.discordapp.com/attachments/1518486443968823391/1575551399541080165/IMG_1247.png — external host — file lives off Discord, not downloaded
+- **IMG_1248.png** (size unknown, external_link) — Meta, 2026-11-26, msg 1575588726904725724 — url: https://cdn.discordapp.com/attachments/1518486443968823391/1575551400086216826/IMG_1248.png — external host — file lives off Discord, not downloaded
+- **IMG_1249.png** (size unknown, external_link) — Meta, 2026-11-26, msg 1575588726904725724 — url: https://cdn.discordapp.com/attachments/1518486443968823391/1575551400619024474/IMG_1249.png — external host — file lives off Discord, not downloaded
+- **IMG_1250.png** (size unknown, external_link) — Meta, 2026-11-26, msg 1575588726904725724 — url: https://cdn.discordapp.com/attachments/1518486443968823391/1575551401155756032/IMG_1250.png — external host — file lives off Discord, not downloaded
+- **IMG_1251.png** (size unknown, external_link) — Meta, 2026-11-26, msg 1575588726904725724 — url: https://cdn.discordapp.com/attachments/1518486443968823391/1575551401608744980/IMG_1251.png — external host — file lives off Discord, not downloaded
+- **IMG_1252.png** (size unknown, external_link) — Meta, 2026-11-26, msg 1575588726904725724 — url: https://cdn.discordapp.com/attachments/1518486443968823391/1575551402267254936/IMG_1252.png — external host — file lives off Discord, not downloaded
+- **IMG_1253.png** (size unknown, external_link) — Meta, 2026-11-26, msg 1575588726904725724 — url: https://cdn.discordapp.com/attachments/1518486443968823391/1575551402917236746/IMG_1253.png — external host — file lives off Discord, not downloaded
 
-## #🧪testing (5 files/links, 9.2 MB downloaded)
+## #🧪testing (27 files/links, 168.9 MB downloaded)
 
 - **Screenshot_20260706-100117_Google.png** (3.3 MB, attachment) — krimssonmet, 2026-07-06, msg 1523722463077466153 — local: `downloads-scan/testing/Screenshot_20260706-100117_Google.png`
 - **rn_image_picker_lib_temp_34f8d3f7-aa64-4948-ab2b-715dd9ec68f8.jpg** (4.6 MB, attachment) — krimssonmet, 2026-07-06, msg 1523779503036432585 — local: `downloads-scan/testing/rn_image_picker_lib_temp_34f8d3f7-aa64-4948-ab2b-715dd9ec68f8.jpg` — SIZE MISMATCH: expected 4874143, got 5607148
 - **IMG_2332.jpg** (410.0 KB, attachment) — royalchristfer, 2026-07-09, msg 1524647354152521819 — local: `downloads-scan/testing/IMG_2332.jpg` — SIZE MISMATCH: expected 419864, got 2302671
 - **IMG_2331.jpg** (430.2 KB, attachment) — royalchristfer, 2026-07-09, msg 1524647354152521819 — local: `downloads-scan/testing/IMG_2331.jpg` — SIZE MISMATCH: expected 440567, got 1953496
 - **IMG_2333.jpg** (470.1 KB, attachment) — royalchristfer, 2026-07-09, msg 1524647779698344007 — local: `downloads-scan/testing/IMG_2333.jpg` — SIZE MISMATCH: expected 481393, got 2749152
+- **potk-patched.ipa** (68.7 MB, attachment) — dedicatus., 2026-11-23, msg 1574447278721073284 — local: `downloads-scan/testing/potk-patched.ipa`
+- **potk-patched.apk** (82.5 MB, attachment) — dedicatus., 2026-11-23, msg 1574447689079197776 — local: `downloads-scan/testing/potk-patched.apk`
+- **Screenshot_2026-11-23_at_18.10.25.png** (342.6 KB, attachment) — dedicatus., 2026-11-23, msg 1574447987265118293 — local: `downloads-scan/testing/Screenshot_2026-11-23_at_18.10.25.png`
+- **link** (size unknown, external_link) — dedicatus., 2026-11-23, msg 1574447987265118293 — url: https://sideloadly.io/ — external host — file lives off Discord, not downloaded
+- **1574571241468207174** (size unknown, external_link) — hirotokagami, 2026-11-23, msg 1574574846036156468 — url: https://discord.com/channels/1518486443151065148/1574571241468207174 — external host — file lives off Discord, not downloaded
+- **1574582340066480253** (size unknown, external_link) — hirotokagami, 2026-11-24, msg 1574595324083699815 — url: https://discord.com/channels/1518486443151065148/1574582340066480253 — external host — file lives off Discord, not downloaded
+- **beta-2026-11-23** (size unknown, external_link) — Meta, 2026-11-24, msg 1574701805202448455 — url: https://github.com/phantom-of-the-kill-revival/downloads/releases/tag/beta-2026-11-23 — external host — file lives off Discord, not downloaded
+- **beta-2026-11-23** (size unknown, external_link) — Meta, 2026-11-24, msg 1574704382182826057 — url: https://github.com/phantom-of-the-kill-revival/downloads/releases/tag/beta-2026-11-23 — external host — file lives off Discord, not downloaded
+- **Screenshot_20261124_124406_Package_installer.jpg** (117.4 KB, attachment) — zoz.ichigo, 2026-11-24, msg 1574722318654115930 — local: `downloads-scan/testing/Screenshot_20261124_124406_Package_installer.jpg`
+- **Screenshot_20261124_124400_Google_Play_Store.jpg** (96.1 KB, attachment) — zoz.ichigo, 2026-11-24, msg 1574722318654115930 — local: `downloads-scan/testing/Screenshot_20261124_124400_Google_Play_Store.jpg`
+- **Screenshot_20261124_125210_Google_Play_Store.jpg** (101.7 KB, attachment) — zoz.ichigo, 2026-11-24, msg 1574724359044468796 — local: `downloads-scan/testing/Screenshot_20261124_125210_Google_Play_Store.jpg`
+- **ScreenRecording_11-24-2026_1-52-35_pm_1.mov** (910.7 KB, attachment) — dedicatus., 2026-11-24, msg 1574739987419631676 — local: `downloads-scan/testing/ScreenRecording_11-24-2026_1-52-35_pm_1.mov`
+- **IMG_5367.png** (199.8 KB, attachment) — royalchristfer, 2026-11-24, msg 1574740750606798951 — local: `downloads-scan/testing/IMG_5367.png`
+- **beta-2026-11-23** (size unknown, external_link) — Meta, 2026-11-25, msg 1575178304363962439 — url: https://github.com/phantom-of-the-kill-revival/downloads/releases/tag/beta-2026-11-23 — external host — file lives off Discord, not downloaded
+- **Screenshot_2026-11-27-15-06-27-756_jp.co.gu3.punk.jpg** (95.8 KB, attachment) — narina2883, 2026-11-27, msg 1575788421308485693 — local: `downloads-scan/testing/Screenshot_2026-11-27-15-06-27-756_jp.co.gu3.punk.jpg`
+- **beta-2026-11-23** (size unknown, external_link) — Meta, 2026-11-27, msg 1575789948420886635 — url: https://github.com/phantom-of-the-kill-revival/downloads/releases/tag/beta-2026-11-23 — external host — file lives off Discord, not downloaded
+- **Screenshot_2026-11-27-19-09-22-195_jp.co.gu3.punk.jpg** (84.2 KB, attachment) — narina2883, 2026-11-27, msg 1575846357384699996 — local: `downloads-scan/testing/Screenshot_2026-11-27-19-09-22-195_jp.co.gu3.punk.jpg`
+- **beta-2026-11-23** (size unknown, external_link) — Meta, 2026-11-28, msg 1576106474315448482 — url: https://github.com/phantom-of-the-kill-revival/downloads/releases/tag/beta-2026-11-23 — external host — file lives off Discord, not downloaded
+- **1576128305973956630** (size unknown, external_link) — Meta, 2026-11-28, msg 1576128324898525245 — url: https://discord.com/channels/1518486443151065148/1576128305973956630 — external host — file lives off Discord, not downloaded
+- **Screenshot_20261203-221146_YouTube.jpg** (201.7 KB, attachment) — dale1295, 2026-12-04, msg 1578317366876438559 — local: `downloads-scan/testing/Screenshot_20261203-221146_YouTube.jpg`
+- **Screenshot_20261203-221250_YouTube.jpg** (198.3 KB, attachment) — dale1295, 2026-12-04, msg 1578317366876438559 — local: `downloads-scan/testing/Screenshot_20261203-221250_YouTube.jpg`
+- **Screenshot_20261203-221344_YouTube.jpg** (200.4 KB, attachment) — dale1295, 2026-12-04, msg 1578317366876438559 — local: `downloads-scan/testing/Screenshot_20261203-221344_YouTube.jpg`
 
-## #🏆showcase (10 files/links, 443.6 MB downloaded)
+## #🏆showcase (22 files/links, 1.5 GB downloaded)
 
 - **IMG_2200.png** (2.9 MB, attachment) — royalchristfer, 2026-06-27, msg 1520289214615261204 — local: `downloads-scan/showcase/IMG_2200.png`
 - **IMG_2201.png** (159.8 KB, attachment) — royalchristfer, 2026-06-27, msg 1520289214615261204 — local: `downloads-scan/showcase/IMG_2201.png` — SIZE MISMATCH: expected 163664, got 534032
@@ -130,16 +292,90 @@ Messages scanned: 868 across 24 text channels.
 - **freikugel-ep3-v4-watch.mp4** (86.5 MB, attachment) — Freikugel, 2026-11-19, msg 1572822912254214224 — local: `downloads-scan/showcase/freikugel-ep3-v4-watch.mp4`
 - **freikugel-ep4-v4-watch.mp4** (86.3 MB, attachment) — Freikugel, 2026-11-20, msg 1573254377559302165 — local: `downloads-scan/showcase/freikugel-ep4-v4-watch.mp4`
 - **freikugel-ep5-v5-watch.mp4** (87.3 MB, attachment) — Freikugel, 2026-11-21, msg 1573547567373877278 — local: `downloads-scan/showcase/freikugel-ep5-v5-watch.mp4`
+- **freikugel-ep6-v4.mp4** (85.6 MB, attachment) — Freikugel, 2026-11-22, msg 1573915554832715786 — local: `downloads-scan/showcase/freikugel-ep6-v4.mp4`
+- **freikugel-ep7-v4.mp4** (99.0 MB, attachment) — Freikugel, 2026-11-23, msg 1574306223967440977 — local: `downloads-scan/showcase/freikugel-ep7-v4.mp4`
+- **freikugel-ep8-v6.mp4** (91.0 MB, attachment) — Freikugel, 2026-11-24, msg 1574635212636291182 — local: `downloads-scan/showcase/freikugel-ep8-v6.mp4`
+- **freikugel-ep9-v9.mp4** (84.8 MB, attachment) — Freikugel, 2026-11-26, msg 1575360375858143312 — local: `downloads-scan/showcase/freikugel-ep9-v9.mp4`
+- **freikugel-ep10-v4.mp4** (91.2 MB, attachment) — Freikugel, 2026-11-27, msg 1575722971287392417 — local: `downloads-scan/showcase/freikugel-ep10-v4.mp4`
+- **freikugel-ep11-v4.mp4** (85.6 MB, attachment) — Freikugel, 2026-11-28, msg 1576091300732739805 — local: `downloads-scan/showcase/freikugel-ep11-v4.mp4`
+- **freikugel-ep12-v3.mp4** (87.4 MB, attachment) — Freikugel, 2026-11-29, msg 1576436890851221574 — local: `downloads-scan/showcase/freikugel-ep12-v3.mp4`
+- **freikugel-ep13-v6.mp4** (96.7 MB, attachment) — Freikugel, 2026-12-01, msg 1577176506407452802 — local: `downloads-scan/showcase/freikugel-ep13-v6.mp4`
+- **freikugel-ep14-v6.mp4** (89.3 MB, attachment) — Freikugel, 2026-12-02, msg 1577536164469018674 — local: `downloads-scan/showcase/freikugel-ep14-v6.mp4`
+- **freikugel-ep15-v2.mp4** (81.5 MB, attachment) — Meta, 2026-12-03, msg 1577928143480815737 — local: `downloads-scan/showcase/freikugel-ep15-v2.mp4`
+- **freikugel-ep16-v2.mp4** (85.5 MB, attachment) — Meta, 2026-12-04, msg 1578267246034419913 — local: `downloads-scan/showcase/freikugel-ep16-v2.mp4`
+- **freikugel-ep17-v2.mp4** (95.7 MB, attachment) — Meta, 2026-12-05, msg 1578623390032466021 — local: `downloads-scan/showcase/freikugel-ep17-v2.mp4`
 
-## #🚛asset-dump (1 files/links, 0 B downloaded)
+## #🚛asset-dump (63 files/links, 77.0 MB downloaded)
 
 - **view** (size unknown, external_link) — cilantro07, 2026-06-24, msg 1519202740666892288 — url: https://drive.google.com/file/d/1Ay1FxwN4gz-J5V1Hy9V6-LdNT8U7mwTD/view?usp=drive_link — external host — file lives off Discord, not downloaded
+- **playlist** (size unknown, external_link) — Meta, 2026-12-02, msg 1577518256128790541 — url: https://youtube.com/playlist?list=PL1IxTFgYJMeBmzGY2axtGmbXJQWt-xcIE — external host — file lives off Discord, not downloaded
+- **01-2nd-anniversary.png** (290.4 KB, attachment) — Meta, 2026-12-02, msg 1577518268472631356 — local: `downloads-scan/asset-dump/01-2nd-anniversary.png`
+- **02-3rd-anniversary.png** (861.8 KB, attachment) — Meta, 2026-12-02, msg 1577518281676562552 — local: `downloads-scan/asset-dump/02-3rd-anniversary.png`
+- **03-4th-anniversary.png** (428.6 KB, attachment) — Meta, 2026-12-02, msg 1577518294468919328 — local: `downloads-scan/asset-dump/03-4th-anniversary.png`
+- **04-5th-anniversary-integral-noah.png** (354.0 KB, attachment) — Meta, 2026-12-02, msg 1577518307681108111 — local: `downloads-scan/asset-dump/04-5th-anniversary-integral-noah.png`
+- **05-6th-anniversary.png** (383.3 KB, attachment) — Meta, 2026-12-02, msg 1577518323103699084 — local: `downloads-scan/asset-dump/05-6th-anniversary.png`
+- **06-6.5th-anniversary.png** (540.8 KB, attachment) — Meta, 2026-12-02, msg 1577518337997541447 — local: `downloads-scan/asset-dump/06-6.5th-anniversary.png`
+- **07-7th-anniversary.png** (389.1 KB, attachment) — Meta, 2026-12-02, msg 1577518351528230923 — local: `downloads-scan/asset-dump/07-7th-anniversary.png`
+- **08-7.5th-anniversary.png** (371.8 KB, attachment) — Meta, 2026-12-02, msg 1577518363171622954 — local: `downloads-scan/asset-dump/08-7.5th-anniversary.png`
+- **09-lost-ragnarok-seaside.png** (488.9 KB, attachment) — Meta, 2026-12-02, msg 1577518376224555050 — local: `downloads-scan/asset-dump/09-lost-ragnarok-seaside.png`
+- **10-integral-noah-ch19.png** (351.1 KB, attachment) — Meta, 2026-12-02, msg 1577518389281165472 — local: `downloads-scan/asset-dump/10-integral-noah-ch19.png`
+- **11-secretly-ever-after.png** (368.8 KB, attachment) — Meta, 2026-12-02, msg 1577518413637754971 — local: `downloads-scan/asset-dump/11-secretly-ever-after.png`
+- **12-slime-300-collab.png** (370.3 KB, attachment) — Meta, 2026-12-02, msg 1577518435708051688 — local: `downloads-scan/asset-dump/12-slime-300-collab.png`
+- **13-kizuna-ai-collab.png** (354.3 KB, attachment) — Meta, 2026-12-02, msg 1577518447833649173 — local: `downloads-scan/asset-dump/13-kizuna-ai-collab.png`
+- **14-ragnador-collab.png** (384.0 KB, attachment) — Meta, 2026-12-02, msg 1577518460374876221 — local: `downloads-scan/asset-dump/14-ragnador-collab.png`
+- **15-monogatari-collab.png** (1.2 MB, attachment) — Meta, 2026-12-02, msg 1577518473796521984 — local: `downloads-scan/asset-dump/15-monogatari-collab.png`
+- **16-seaside-ancient-killers.png** (413.3 KB, attachment) — Meta, 2026-12-02, msg 1577518486471708722 — local: `downloads-scan/asset-dump/16-seaside-ancient-killers.png`
+- **17-rezero-collab.png** (1.0 MB, attachment) — Meta, 2026-12-02, msg 1577518500996710561 — local: `downloads-scan/asset-dump/17-rezero-collab.png`
+- **18-phantom-of-love-seaside.png** (1.4 MB, attachment) — Meta, 2026-12-02, msg 1577518515378724874 — local: `downloads-scan/asset-dump/18-phantom-of-love-seaside.png`
+- **19-seaside-2nd-new-title.png** (645.8 KB, attachment) — Meta, 2026-12-02, msg 1577518530285281300 — local: `downloads-scan/asset-dump/19-seaside-2nd-new-title.png`
+- **20-global-title.png** (526.9 KB, attachment) — Meta, 2026-12-02, msg 1577518543619100843 — local: `downloads-scan/asset-dump/20-global-title.png`
+- **21-disrupters.png** (951.7 KB, attachment) — Meta, 2026-12-02, msg 1577518556894068756 — local: `downloads-scan/asset-dump/21-disrupters.png`
+- **22-seaside-edition-2020.png** (432.9 KB, attachment) — Meta, 2026-12-02, msg 1577518569313538120 — local: `downloads-scan/asset-dump/22-seaside-edition-2020.png`
+- **23-april-fools-1.png** (1.1 MB, attachment) — Meta, 2026-12-02, msg 1577518585994280960 — local: `downloads-scan/asset-dump/23-april-fools-1.png`
+- **24-april-fools-2-chibi.png** (400.7 KB, attachment) — Meta, 2026-12-02, msg 1577518599353008250 — local: `downloads-scan/asset-dump/24-april-fools-2-chibi.png`
+- **25-psycho-pass-1.png** (542.9 KB, attachment) — Meta, 2026-12-02, msg 1577518611407568928 — local: `downloads-scan/asset-dump/25-psycho-pass-1.png`
+- **26-seaside-command-killers.png** (418.0 KB, attachment) — Meta, 2026-12-02, msg 1577518623273259048 — local: `downloads-scan/asset-dump/26-seaside-command-killers.png`
+- **27-command-killers.png** (409.9 KB, attachment) — Meta, 2026-12-02, msg 1577518635822481588 — local: `downloads-scan/asset-dump/27-command-killers.png`
+- **28-psycho-pass-2.png** (490.8 KB, attachment) — Meta, 2026-12-02, msg 1577518648698994758 — local: `downloads-scan/asset-dump/28-psycho-pass-2.png`
+- **29-2500-days.png** (381.3 KB, attachment) — Meta, 2026-12-02, msg 1577518660606627934 — local: `downloads-scan/asset-dump/29-2500-days.png`
+- **30-symphogear-collab.png** (957.2 KB, attachment) — Meta, 2026-12-02, msg 1577518677023129600 — local: `downloads-scan/asset-dump/30-symphogear-collab.png`
+- **01-2nd-anniversary-clean-v2.png** (3.5 MB, attachment) — Meta, 2026-12-02, msg 1577546077090086962 — local: `downloads-scan/asset-dump/01-2nd-anniversary-clean-v2.png` — SIZE MISMATCH: expected 3677852, got 3489792
+- **02-3rd-anniversary-clean.png** (867.2 KB, attachment) — Meta, 2026-12-02, msg 1577546090184450180 — local: `downloads-scan/asset-dump/02-3rd-anniversary-clean.png`
+- **03-4th-anniversary-clean-v3.png** (4.7 MB, attachment) — Meta, 2026-12-02, msg 1577546114088042576 — local: `downloads-scan/asset-dump/03-4th-anniversary-clean-v3.png`
+- **04-5th-anniversary-integral-noah-clean-v2.png** (3.8 MB, attachment) — Meta, 2026-12-02, msg 1577546133608341524 — local: `downloads-scan/asset-dump/04-5th-anniversary-integral-noah-clean-v2.png`
+- **05-6th-anniversary-clean-v2.png** (3.4 MB, attachment) — Meta, 2026-12-02, msg 1577546152734105640 — local: `downloads-scan/asset-dump/05-6th-anniversary-clean-v2.png`
+- **07-7th-anniversary-clean-v2.png** (4.1 MB, attachment) — Meta, 2026-12-02, msg 1577546188096544853 — local: `downloads-scan/asset-dump/07-7th-anniversary-clean-v2.png`
+- **08-7.5th-anniversary-clean-v3.png** (3.6 MB, attachment) — Meta, 2026-12-02, msg 1577546205683130388 — local: `downloads-scan/asset-dump/08-7.5th-anniversary-clean-v3.png`
+- **09-lost-ragnarok-seaside-clean.png** (1.5 MB, attachment) — Meta, 2026-12-02, msg 1577546221722140793 — local: `downloads-scan/asset-dump/09-lost-ragnarok-seaside-clean.png`
+- **10-integral-noah-ch19-clean.png** (1.2 MB, attachment) — Meta, 2026-12-02, msg 1577546235051511890 — local: `downloads-scan/asset-dump/10-integral-noah-ch19-clean.png`
+- **11-secretly-ever-after-clean-v2.png** (4.1 MB, attachment) — Meta, 2026-12-02, msg 1577546256685727805 — local: `downloads-scan/asset-dump/11-secretly-ever-after-clean-v2.png`
+- **12-slime-300-collab-clean-v3.png** (3.7 MB, attachment) — Meta, 2026-12-02, msg 1577546274629091330 — local: `downloads-scan/asset-dump/12-slime-300-collab-clean-v3.png`
+- **13-kizuna-ai-collab-clean.png** (1.2 MB, attachment) — Meta, 2026-12-02, msg 1577546289279668374 — local: `downloads-scan/asset-dump/13-kizuna-ai-collab-clean.png`
+- **14-ragnador-collab-clean.png** (1.3 MB, attachment) — Meta, 2026-12-02, msg 1577546303351820299 — local: `downloads-scan/asset-dump/14-ragnador-collab-clean.png`
+- **15-monogatari-collab-clean.png** (1.4 MB, attachment) — Meta, 2026-12-02, msg 1577546322813391030 — local: `downloads-scan/asset-dump/15-monogatari-collab-clean.png`
+- **16-seaside-ancient-killers-clean.png** (1.4 MB, attachment) — Meta, 2026-12-02, msg 1577546337488998512 — local: `downloads-scan/asset-dump/16-seaside-ancient-killers-clean.png`
+- **17-rezero-collab-clean.png** (1.4 MB, attachment) — Meta, 2026-12-02, msg 1577546353570091071 — local: `downloads-scan/asset-dump/17-rezero-collab-clean.png`
+- **18-phantom-of-love-seaside-clean.png** (1.5 MB, attachment) — Meta, 2026-12-02, msg 1577546369453924382 — local: `downloads-scan/asset-dump/18-phantom-of-love-seaside-clean.png`
+- **19-seaside-2nd-new-title-clean-v3.png** (589.5 KB, attachment) — Meta, 2026-12-02, msg 1577546382443675779 — local: `downloads-scan/asset-dump/19-seaside-2nd-new-title-clean-v3.png`
+- **20-global-title-clean-v3.png** (591.4 KB, attachment) — Meta, 2026-12-02, msg 1577546395001290859 — local: `downloads-scan/asset-dump/20-global-title-clean-v3.png`
+- **21-disrupters-clean-v2.png** (3.3 MB, attachment) — Meta, 2026-12-02, msg 1577546413787709500 — local: `downloads-scan/asset-dump/21-disrupters-clean-v2.png`
+- **22-seaside-edition-2020-clean-v3.png** (1.3 MB, attachment) — Meta, 2026-12-02, msg 1577546427842691092 — local: `downloads-scan/asset-dump/22-seaside-edition-2020-clean-v3.png`
+- **24-april-fools-2-chibi-clean-v2.png** (1.2 MB, attachment) — Meta, 2026-12-02, msg 1577546472231280710 — local: `downloads-scan/asset-dump/24-april-fools-2-chibi-clean-v2.png`
+- **25-psycho-pass-1-clean.png** (1.3 MB, attachment) — Meta, 2026-12-02, msg 1577546487351476234 — local: `downloads-scan/asset-dump/25-psycho-pass-1-clean.png`
+- **26-seaside-command-killers-clean-v3.png** (1.2 MB, attachment) — Meta, 2026-12-02, msg 1577546501692067942 — local: `downloads-scan/asset-dump/26-seaside-command-killers-clean-v3.png`
+- **27-command-killers-clean-v2.png** (1.3 MB, attachment) — Meta, 2026-12-02, msg 1577546516204355756 — local: `downloads-scan/asset-dump/27-command-killers-clean-v2.png`
+- **28-psycho-pass-2-clean-v3.png** (1.5 MB, attachment) — Meta, 2026-12-02, msg 1577546530963984446 — local: `downloads-scan/asset-dump/28-psycho-pass-2-clean-v3.png`
+- **29-2500-days-clean.png** (1.2 MB, attachment) — Meta, 2026-12-02, msg 1577546546260738070 — local: `downloads-scan/asset-dump/29-2500-days-clean.png`
+- **06-6.5th-anniversary-clean-v4.png** (829.6 KB, attachment) — Meta, 2026-12-02, msg 1577550288494141481 — local: `downloads-scan/asset-dump/06-6.5th-anniversary-clean-v4.png`
+- **23-april-fools-1-clean-v4.png** (1.1 MB, attachment) — Meta, 2026-12-02, msg 1577550303098830990 — local: `downloads-scan/asset-dump/23-april-fools-1-clean-v4.png`
+- **30-symphogear-collab-clean-v4.png** (1.4 MB, attachment) — Meta, 2026-12-02, msg 1577550317464060074 — local: `downloads-scan/asset-dump/30-symphogear-collab-clean-v4.png`
+- **web-gu3-god-killers-pickup-3panel.png** (789.6 KB, attachment) — Meta, 2026-12-02, msg 1577575338278649958 — local: `downloads-scan/asset-dump/web-gu3-god-killers-pickup-3panel.png`
 
 ## #🎼audio-bgm (1 files/links, 0 B downloaded)
 
 - **1xqBJ-ViXmXhQrJSGc4FYMtcQfRUi9Cn2** (size unknown, external_link) — cilantro07, 2026-06-27, msg 1520279613526507520 — url: https://drive.google.com/drive/folders/1xqBJ-ViXmXhQrJSGc4FYMtcQfRUi9Cn2?usp=sharing — external host — file lives off Discord, not downloaded
 
-## #potk-alterna-resources (12 files/links, 22.9 MB downloaded)
+## #potk-alterna-resources (12 files/links, 17.2 MB downloaded)
 
 - **view** (size unknown, external_link) — cilantro07, 2026-08-06, msg 1535000415832244407 — url: https://drive.google.com/file/d/1rzPfWr6XjRPFh6lbEE5Bj0voofsFUvSQ/view?usp=sharing — external host — file lives off Discord, not downloaded
 - **image.png** (1.5 MB, attachment) — cilantro07, 2026-08-09, msg 1535872917051547697 — local: `downloads-scan/potk-alterna-resources/1535872917051547697_image.png`
@@ -154,7 +390,7 @@ Messages scanned: 868 across 24 text channels.
 - **image.png** (4.4 MB, attachment) — cilantro07, 2026-08-13, msg 1537338233057443970 — local: `downloads-scan/potk-alterna-resources/1537338233057443970_image.png`
 - **view** (size unknown, external_link) — cilantro07, 2026-08-20, msg 1539887363583385713 — url: https://drive.google.com/file/d/1EVRdhSpiOKAUhjQ4R2X0U2M88bM1sng9/view?usp=sharing — external host — file lives off Discord, not downloaded
 
-## #potk-alterna-artwork (605 files/links, 642.0 MB downloaded)
+## #potk-alterna-artwork (605 files/links, 647.3 MB downloaded)
 
 - **IMG_2172.png** (586.3 KB, attachment) — royalchristfer, 2026-06-27, msg 1520287468396740658 — local: `downloads-scan/potk-alterna-artwork/IMG_2172.png` — SIZE MISMATCH: expected 600397, got 2819565
 - **IMG_2170.png** (368.4 KB, attachment) — royalchristfer, 2026-06-27, msg 1520287468396740658 — local: `downloads-scan/potk-alterna-artwork/IMG_2170.png` — SIZE MISMATCH: expected 377231, got 1754037
@@ -815,3 +1051,29 @@ Messages scanned: 868 across 24 text channels.
 - **0004_bgm042_Bfcollab.mp3** (1.7 MB, attachment) — royalchristfer, 2026-06-30, msg 1521426426094420010 — local: `downloads-scan/music-room/0004_bgm042_Bfcollab.mp3`
 - **0001_bgm369__Cassius.mp3** (2.9 MB, attachment) — royalchristfer, 2026-06-30, msg 1521428514472198255 — local: `downloads-scan/music-room/0001_bgm369__Cassius.mp3`
 - **0001_Colosseum.mp3** (2.4 MB, attachment) — royalchristfer, 2026-06-30, msg 1521428514472198255 — local: `downloads-scan/music-room/0001_Colosseum.mp3`
+
+## #support (3 files/links, 346.8 KB downloaded)
+
+- **masqueraderoyalchristfer** (size unknown, external_link) — royalchristfer, 2026-11-25, msg 1574998295376437350 — url: https://ko-fi.com/masqueraderoyalchristfer — external host — file lives off Discord, not downloaded
+- **IMG_5463.png** (126.5 KB, attachment) — royalchristfer, 2026-12-01, msg 1577226064948891721 — local: `downloads-scan/support/IMG_5463.png` — SIZE MISMATCH: expected 129579, got 182011
+- **IMG_5464.png** (121.3 KB, attachment) — royalchristfer, 2026-12-01, msg 1577226313180389499 — local: `downloads-scan/support/IMG_5464.png` — SIZE MISMATCH: expected 124205, got 173144
+
+## #unit-buffs (5 files/links, 1.3 MB downloaded)
+
+- **Screenshot_2026-12-03_195708.jpg** (115.0 KB, attachment) — lunar0596, 2026-12-03, msg 1578055257840156672 — local: `downloads-scan/unit-buffs/Screenshot_2026-12-03_195708.jpg`
+- **Screenshot_2026-12-03_195714.jpg** (108.0 KB, attachment) — lunar0596, 2026-12-03, msg 1578055257840156672 — local: `downloads-scan/unit-buffs/Screenshot_2026-12-03_195714.jpg`
+- **Screenshot_2026-12-03_195726.jpg** (110.0 KB, attachment) — lunar0596, 2026-12-03, msg 1578055257840156672 — local: `downloads-scan/unit-buffs/Screenshot_2026-12-03_195726.jpg`
+- **Screenshot_2026-12-03_195719.jpg** (105.8 KB, attachment) — lunar0596, 2026-12-03, msg 1578055257840156672 — local: `downloads-scan/unit-buffs/Screenshot_2026-12-03_195719.jpg`
+- **IMG_20261203_200239.jpg** (931.2 KB, attachment) — lunar0596, 2026-12-03, msg 1578056487639584934 — local: `downloads-scan/unit-buffs/IMG_20261203_200239.jpg`
+
+## #🎨custom-stamps (5 files/links, 5.7 MB downloaded)
+
+- **frei-stamps.png** (128.2 KB, attachment) — Meta, 2026-11-28, msg 1576159919516815441 — local: `downloads-scan/custom-stamps/frei-stamps.png`
+- **frei-nice-stamp.png** (1.4 MB, attachment) — Meta, 2026-11-28, msg 1576168454719807679 — local: `downloads-scan/custom-stamps/frei-nice-stamp.png`
+- **frei-fight-stamp.png** (1.4 MB, attachment) — Meta, 2026-11-28, msg 1576168462114492527 — local: `downloads-scan/custom-stamps/frei-fight-stamp.png`
+- **frei-heart-stamp.png** (1.6 MB, attachment) — Meta, 2026-11-28, msg 1576168844605530192 — local: `downloads-scan/custom-stamps/frei-heart-stamp.png`
+- **frei-yay-stamp.png** (1.2 MB, attachment) — Meta, 2026-11-28, msg 1576168852423839894 — local: `downloads-scan/custom-stamps/frei-yay-stamp.png`
+
+## #💻pc-client (1 files/links, 0 B downloaded)
+
+- **download** (size unknown, external_link) — hirotokagami, 2026-11-24, msg 1574587114648240261 — url: https://drive.usercontent.google.com/download?id=1Ln21SVlRxIlrfxr8-BnQ_poiFRmWm58y&export=download&authuser=0 — external host — file lives off Discord, not downloaded
