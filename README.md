@@ -23,7 +23,7 @@ Scanned 2026-11-21, updated 2026-12-05: 2020 messages across all text channels, 
 
 Files over 25 MB live in the [v1.0 release](https://github.com/phantom-of-the-kill-revival/downloads/releases/tag/v1.0), not in the repo itself — including the episode videos and gameplay clips added 2026-12-05.
 
-The current test build lives in the [beta-2026-11-23 release](https://github.com/phantom-of-the-kill-revival/downloads/releases/tag/beta-2026-11-23): patched potk-patched.apk (82.5 MB) and potk-patched.ipa (68.7 MB), plus potk-patched-arm64.apk (85.9 MB, Nov 27) for 64-bit Android / BlueStacks. The PC client (hiroto, Nov 24, 13 GB PoK.rar) is linked from the beta release — Google Drive only, too large for GitHub. Install guide in #apk-versions on Discord.
+The current test build lives in the [beta-2026-11-23 release](https://github.com/phantom-of-the-kill-revival/downloads/releases/tag/beta-2026-11-23): patched potk-patched.apk (82.5 MB) and potk-patched.ipa (68.7 MB), plus potk-patched-arm64.apk (85.9 MB, Nov 27) for 64-bit Android / BlueStacks. The PC client (hiroto, Nov 24, updated Dec 1, 13 GB PoK.rar) is linked from the beta release — Google Drive only, too large for GitHub. Install guide in #apk-versions on Discord.
 
 
 ## Downloads that live elsewhere
