@@ -1,13 +1,13 @@
 # Phantom of the Kill Revival — Discord Downloads Catalog
 
-Generated 2026-12-05T09:39:08.021287+00:00 (UTC). Guild 1518486443151065148.
-Messages scanned: 2020 across 25 text channels (868 on 2026-11-21, 1152 new on 2026-12-05).
+Generated 2026-12-08T20:52:07.131255+00:00 (UTC). Guild 1518486443151065148.
+Messages scanned: 2020 across 25 text channels (868 on 2026-11-21, 1152 new on 2026-12-05), plus Dec 8 delta scan (5 new entries).
 
 ## Summary
 
-- Total entries: **1007** (930 attachments, 77 external links)
-- Attachments downloaded OK: 930
-- Total downloaded (unique files): **3.7 GB**
+- Total entries: **1012** (933 attachments, 79 external links)
+- Attachments downloaded OK: 933
+- Total downloaded (unique files): **3.8 GB**
 - Over GitHub's 100 MB per-file limit: **6**
 - Failed downloads: 0; skipped (>500 MB): 0; size mismatches: 42
 
@@ -27,7 +27,7 @@ Messages scanned: 2020 across 25 text channels (868 on 2026-11-21, 1152 new on 2
 - **revival-banner.gif** (13.4 MB, attachment) — Meta, 2026-11-22, msg 1574023568134512742 — local: `downloads-scan/announcements/revival-banner.gif`
 - **potk-invite-tyrfing-join-us-v3.png** (2.0 MB, attachment) — Meta, 2026-11-22, msg 1574034418434056193 — local: `downloads-scan/announcements/potk-invite-tyrfing-join-us-v3.png`
 
-## #🗣️general (111 files/links, 193.5 MB downloaded)
+## #🗣️general (113 files/links, 194.4 MB downloaded)
 
 - **eefa806e041daedb0d2925ad835c96fb-2721743562.webp** (19.5 KB, attachment) — _.freebie._5225, 2026-06-23, msg 1518781533274509443 — local: `downloads-scan/general/eefa806e041daedb0d2925ad835c96fb-2721743562.webp`
 - **Screenshot_20240403_170723.jpg** (149.2 KB, attachment) — wolfmannsw, 2026-06-23, msg 1518793137072377986 — local: `downloads-scan/general/Screenshot_20240403_170723.jpg`
@@ -140,8 +140,10 @@ Messages scanned: 2020 across 25 text channels (868 on 2026-11-21, 1152 new on 2
 - **image.png** (20.2 KB, attachment) — don_is_plain, 2026-12-03, msg 1578097618397962323 — local: `downloads-scan/general/1578097618397962323_image.png`
 - **image.png** (67.1 KB, attachment) — don_is_plain, 2026-12-03, msg 1578099410544369744 — local: `downloads-scan/general/1578099410544369744_image.png` — SIZE MISMATCH: expected 68714, got 91478
 - **image.png** (68.8 KB, attachment) — don_is_plain, 2026-12-03, msg 1578099830071361638 — local: `downloads-scan/general/1578099830071361638_image.png` — SIZE MISMATCH: expected 70442, got 99725
+- **Screenshot_2026-12-05_at_20.21.40.png** (1009.0 KB, attachment) — dedicatus., 2026-12-05, msg 1578823741624819873 — local: `downloads-scan/general/Screenshot_2026-12-05_at_20.21.40.png`
+- **togif.gif** (size unknown, external_link) — l_orge, 2026-12-05, msg 1578829137466884419 — url: https://cdn.discordapp.com/attachments/1532503525769347152/1578749269454749776/togif.gif — external host — file lives off Discord, not downloaded
 
-## #🎤off-topic (9 files/links, 470.8 MB downloaded)
+## #🎤off-topic (10 files/links, 470.8 MB downloaded)
 
 - **image-21-1.png** (114.0 KB, attachment) — l_orge, 2026-08-08, msg 1535442252871241889 — local: `downloads-scan/off-topic/image-21-1.png`
 - **image.png** (3.6 MB, attachment) — moruma., 2026-11-25, msg 1575054135013810267 — local: `downloads-scan/off-topic/image.png` — SIZE MISMATCH: expected 3804918, got 4297786
@@ -152,6 +154,7 @@ Messages scanned: 2020 across 25 text channels (868 on 2026-11-21, 1152 new on 2
 - **2026-08-24_15-52-03.mp4** (296.0 MB, attachment) — moruma., 2026-11-25, msg 1575057761329479811 — local: `downloads-scan/off-topic/2026-08-24_15-52-03.mp4`
 - **aster_gameplay.mp4** (170.6 MB, attachment) — moruma., 2026-11-25, msg 1575060260161589299 — local: `downloads-scan/off-topic/aster_gameplay.mp4`
 - **image.png** (38.3 KB, attachment) — moruma., 2026-12-01, msg 1577147943763316786 — local: `downloads-scan/off-topic/image.png` — SIZE MISMATCH: expected 39260, got 57198
+- **WffBjaeCR** (size unknown, external_link) — luismans3981, 2026-12-05, msg 1578782587663425669 — url: https://discord.gg/WffBjaeCR — external host — file lives off Discord, not downloaded
 
 ## #start-here (2 files/links, 2.8 MB downloaded)
 
@@ -280,7 +283,7 @@ Messages scanned: 2020 across 25 text channels (868 on 2026-11-21, 1152 new on 2
 - **Screenshot_20261203-221250_YouTube.jpg** (198.3 KB, attachment) — dale1295, 2026-12-04, msg 1578317366876438559 — local: `downloads-scan/testing/Screenshot_20261203-221250_YouTube.jpg`
 - **Screenshot_20261203-221344_YouTube.jpg** (200.4 KB, attachment) — dale1295, 2026-12-04, msg 1578317366876438559 — local: `downloads-scan/testing/Screenshot_20261203-221344_YouTube.jpg`
 
-## #🏆showcase (22 files/links, 1.5 GB downloaded)
+## #🏆showcase (24 files/links, 1.7 GB downloaded)
 
 - **IMG_2200.png** (2.9 MB, attachment) — royalchristfer, 2026-06-27, msg 1520289214615261204 — local: `downloads-scan/showcase/IMG_2200.png`
 - **IMG_2201.png** (159.8 KB, attachment) — royalchristfer, 2026-06-27, msg 1520289214615261204 — local: `downloads-scan/showcase/IMG_2201.png` — SIZE MISMATCH: expected 163664, got 534032
@@ -304,6 +307,8 @@ Messages scanned: 2020 across 25 text channels (868 on 2026-11-21, 1152 new on 2
 - **freikugel-ep15-v2.mp4** (81.5 MB, attachment) — Meta, 2026-12-03, msg 1577928143480815737 — local: `downloads-scan/showcase/freikugel-ep15-v2.mp4`
 - **freikugel-ep16-v2.mp4** (85.5 MB, attachment) — Meta, 2026-12-04, msg 1578267246034419913 — local: `downloads-scan/showcase/freikugel-ep16-v2.mp4`
 - **freikugel-ep17-v2.mp4** (95.7 MB, attachment) — Meta, 2026-12-05, msg 1578623390032466021 — local: `downloads-scan/showcase/freikugel-ep17-v2.mp4`
+- **freikugel-ep18-v3.mp4** (85.5 MB, attachment) — Meta, 2026-12-07, msg 1579343154589474896 — local: `downloads-scan/showcase/freikugel-ep18-v3.mp4`
+- **freikugel-ep19-v3.mp4** (88.6 MB, attachment) — Meta, 2026-12-08, msg 1579768095776579584 — local: `downloads-scan/showcase/freikugel-ep19-v3.mp4`
 
 ## #🚛asset-dump (63 files/links, 77.0 MB downloaded)
 
